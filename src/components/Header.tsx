@@ -3,7 +3,6 @@ import { useEffect, useState } from 'react'
 const navLinks = [
   { href: '#projetos', label: 'Projetos' },
   { href: '#experiencia', label: 'Experiência' },
-  { href: '#contato', label: 'Contato' },
 ] as const
 
 export function Header() {
