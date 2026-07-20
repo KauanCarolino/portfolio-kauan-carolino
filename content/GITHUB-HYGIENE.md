@@ -7,11 +7,10 @@ Perfil: https://github.com/KauanCarolino
 Após criar os repos:
 
 1. `portfolio-kauan-carolino`
-2. `auralux` (ou nome final do gestor-de-poste)
-3. `legislative-system-case-study`
-4. `acolher-system-case-study`
-5. `exodo-id` (Êxodo ID)
-6. `book-api`
+2. `legislative-system-case-study`
+3. `acolher-system-case-study`
+4. `exodo-id` (Êxodo ID)
+5. `book-api`
 
 Perfil README: colar `content/github-profile-README.md` em `KauanCarolino/KauanCarolino`.
 

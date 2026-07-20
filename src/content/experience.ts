@@ -7,17 +7,6 @@ export interface ExperienceItem {
 }
 
 export const experience: ExperienceItem[] = [
-  // {
-  //   id: 'auralux-exp',
-  //   title: 'Engenharia de software — GIS e operação',
-  //   org: 'Auralux / iluminação pública',
-  //   period: 'Projeto principal',
-  //   bullets: [
-  //     'GeoDjango + PostGIS para parque de ativos georreferenciados.',
-  //     'Otimização de endpoint de mapa (queries, índices, Redis).',
-  //     'API DRF, papéis (ADMIN/GESTOR/AGENTE/ATENDENTE) e conformidade LGPD.',
-  //   ],
-  // },
   {
     id: 'gov-exp',
     title: 'Sistemas governamentais em produção',

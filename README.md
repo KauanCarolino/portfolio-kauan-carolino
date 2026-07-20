@@ -30,7 +30,7 @@ npm run build
 | `content/github-profile-README.md` | Colar no repo `KauanCarolino/KauanCarolino` |
 | `content/readme-template.md` | Padrão de README dos projetos |
 | `content/case-studies/` | Drafts para criar repos case study |
-| `content/projects/` | Drafts de README (Auralux, Êxodo ID, Book API) |
+| `content/projects/` | Drafts de README (Êxodo ID, Book API) |
 | `content/GITHUB-HYGIENE.md` | Checklist de pins/arquivar |
 
 ## Deploy

@@ -11,29 +11,6 @@ export interface Project {
 }
 
 export const projects: Project[] = [
-  // {
-  //   id: 'auralux',
-  //   name: 'Auralux',
-  //   tagline:
-  //     'Sistema inteligente para gestão operacional de iluminação pública municipal.',
-  //   stack: [
-  //     'Django 5',
-  //     'DRF',
-  //     'PostgreSQL + PostGIS',
-  //     'HTMX',
-  //     'Leaflet',
-  //     'Redis',
-  //     'Tailwind',
-  //   ],
-  //   impacts: [
-  //     'Mapa operacional com clusterização e tiles cacheados (Redis) — latência de ~15s para <2s com queries otimizadas, índices compostos e cache-aside.',
-  //     'API REST versionada (/api/v1) + JWT, inventário georreferenciado e dashboard de KPIs/SLA.',
-  //     'Arquitetura híbrida HTMX + DRF, seed de 10k postes, testes pytest e classificação LGPD.',
-  //   ],
-  //   repoUrl: 'https://github.com/KauanCarolino',
-  //   featured: true,
-  //   kind: 'code',
-  // },
   {
     id: 'legislative',
     name: 'Sistema Legislativo',

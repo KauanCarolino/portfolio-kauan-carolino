@@ -10,7 +10,6 @@
 
 | Projeto | O que é |
 |---------|---------|
-| **[Auralux](https://github.com/KauanCarolino)** | Gestão de iluminação pública — mapa GIS, API, dashboard, cache Redis |
 | **[Sistema Legislativo](https://github.com/KauanCarolino/legislative-system-case-study)** | Case study (gov) — arquitetura e desafios sem código proprietário |
 | **[Sistema Acolher](https://github.com/KauanCarolino/acolher-system-case-study)** | Case study — auth, Celery, cache, notificações |
 | **Êxodo ID** | Extensão Chrome Manifest V3 — export CSV local do Instagram |
